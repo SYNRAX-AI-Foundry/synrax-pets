@@ -9,12 +9,12 @@
   ]},
   "pages":[
     {"id":"prepare","title":"Start with 40 photos","sections":[{"id":"files","blocks":[
-      {"id":"download","kind":"text","text":"In Project settings, download all six files or choose them in stages. Add 40 images to Gallery. Check progress in Oxford Pets study below the downloads. The 20 test photos stay separate."},
+      {"id":"download","kind":"text","text":"Check progress on Overview. If files are cached, choose Add dataset to project library. Browse photos in Gallery, reference masks in Annotation Studio and labels in Data Explorer. Use the Training group for the 40 study photos. The 20 evaluation photos stay separate."},
       {"id":"sources","kind":"document","label":"Check model access and storage","path":"README.md"},
       {"id":"begin","kind":"link","page":"segment","label":"Start the first experiment"}
     ]}]},
     {"id":"segment","title":"Find the animal","sections":[{"id":"masks","blocks":[
-      {"id":"review","kind":"text","text":"In Project settings, find Oxford Pets study. Place a point, choose Suggest with SlimSAM and correct the orange area. Confirm each animal mask. Train and test the animal detector."},
+      {"id":"review","kind":"text","text":"Open Annotation Studio → Overview. In Oxford Pets study, place a point, choose Suggest with SlimSAM and correct the orange area. Confirm each animal mask. Train and test the animal detector."},
       {"id":"method","kind":"document","label":"Read the training and scoring steps","path":"docs/guide.md"},
       {"id":"next","kind":"link","page":"classify","label":"Reuse your masks"}
     ]}]},

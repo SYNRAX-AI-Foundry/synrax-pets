@@ -1,7 +1,7 @@
 format: synrax.project/v1
 id: org.synrax.oxford-pets
 name: Oxford Pets
-version: "0.3.0"
+version: "0.3.1"
 profile: blueprint
 settings:
   samples: false

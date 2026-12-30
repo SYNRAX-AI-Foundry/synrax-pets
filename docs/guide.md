@@ -1,7 +1,9 @@
 # Two trials with the same masks
 
-1. In Project settings, check all six downloads. Choose **Add 40 images
-   to Gallery**. The study below shows review progress. If model access
+1. Check progress on Overview. Choose **Add dataset to project library** if
+   the files are already cached. Browse photos in Gallery and explore labels
+   in Data Explorer. Open Annotation Studio → Annotation Browser for reference
+   masks, or Annotation Studio → Overview for the study. If model access
    is missing, ask the host operator to check the study runtime.
 2. Use Oxford's trainval and test lists for membership only. Sort image IDs
    in each split by SHA-256 of the UTF-8 string `pets-v1:` plus the ID.
