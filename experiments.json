@@ -1,0 +1,16 @@
+{
+  "format": "synrax.patch-study/v1",
+  "patchSize": 16,
+  "foreground": 0.8,
+  "background": 0.2,
+  "species": ["cat", "dog"],
+  "evaluation": {
+    "list": "annotations/test.txt",
+    "count": 20,
+    "seed": "pets-v1:",
+    "trimaps": "annotations/trimaps/",
+    "positive": 1,
+    "negative": 2,
+    "ignore": 3
+  }
+}

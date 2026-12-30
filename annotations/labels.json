@@ -1,0 +1,11 @@
+{
+  "format": "synrax.labels/v1",
+  "definition": {
+    "id": "org.synrax.pets.species",
+    "version": 1,
+    "question": "Is the pet a cat or a dog?",
+    "guide": "Label the animal inside the confirmed mask. Skip the photo if you cannot tell.",
+    "choices": ["cat", "dog"]
+  },
+  "answers": []
+}

@@ -1,0 +1,26 @@
+{
+  "format":"synrax.workspace-definition/v1",
+  "title":"Oxford Pets",
+  "summary":"Use one set of human masks for two experiments.",
+  "navigation":{"layout":"guided","home":"prepare","items":[
+    {"id":"setup","page":"prepare","label":"Prepare the photos"},
+    {"id":"first","page":"segment","label":"Animal or background"},
+    {"id":"second","page":"classify","label":"Cat or dog"}
+  ]},
+  "pages":[
+    {"id":"prepare","title":"Start with 40 photos","sections":[{"id":"files","blocks":[
+      {"id":"download","kind":"text","text":"In Project settings, download all six files or choose them in stages. Add 40 images to Gallery. Check progress in Oxford Pets study below the downloads. The 20 test photos stay separate."},
+      {"id":"sources","kind":"document","label":"Check model access and storage","path":"README.md"},
+      {"id":"begin","kind":"link","page":"segment","label":"Start the first experiment"}
+    ]}]},
+    {"id":"segment","title":"Find the animal","sections":[{"id":"masks","blocks":[
+      {"id":"review","kind":"text","text":"In Project settings, find Oxford Pets study. Place a point, choose Suggest with SlimSAM and correct the orange area. Confirm each animal mask. Train and test the animal detector."},
+      {"id":"method","kind":"document","label":"Read the training and scoring steps","path":"docs/guide.md"},
+      {"id":"next","kind":"link","page":"classify","label":"Reuse your masks"}
+    ]}]},
+    {"id":"classify","title":"Identify the species","sections":[{"id":"labels","blocks":[
+      {"id":"species","kind":"text","text":"In Oxford Pets study, save cat or dog for each confirmed animal. Include both species. Train and test both classifiers. Compare animal scores with the Oxford reference and check the species table."},
+      {"id":"results","kind":"document","label":"Check the evaluation rules","path":"docs/guide.md"}
+    ]}]}
+  ]
+}
